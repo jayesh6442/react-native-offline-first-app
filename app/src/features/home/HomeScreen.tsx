@@ -8,7 +8,6 @@ import { ProductSections } from "../products/ProductSections";
 export function HomeScreen() {
     return (
         <ScrollView
-            showsHorizontalScrollIndicator={false}
             showsVerticalScrollIndicator={false}
             className="flex-1 bg-white">
             <Header />
