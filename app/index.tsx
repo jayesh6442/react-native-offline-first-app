@@ -3,6 +3,7 @@ import "./global.css"
 import { Button, Text, View } from "react-native";
 import { initDB } from "./src";
 import { addToCart } from "./src/domain/cart";
+import { processSyncQueueOnce } from './src/sync/engine';
 
 export default function Index() {
 
@@ -15,6 +16,7 @@ export default function Index() {
         test
       </Text>
       <Button title="Insert Item " onPress={(() => addToCart('Product A '))}></Button>
+      <Button title="process" onPress={processSyncQueueOnce}></Button>
     </View>
   );
 }

@@ -80,16 +80,13 @@ export function addToCart(productId: string) {
             now,
         ]
     );
-
     // 3. Read both tables
     const cartRows = db.getAllSync(
         'SELECT * FROM cart_items;'
     );
-
     const syncRows = db.getAllSync(
         'SELECT * FROM sync_queue;'
     );
-
     console.log('Cart items:', cartRows);
     console.log('Sync queue:', syncRows);
 }
